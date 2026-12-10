@@ -1,0 +1,6 @@
+{
+  "name": "Exploradores del Conocimiento: Ciencia, Investigación y Tecnología",
+  "description": "Plataforma educativa interactiva basada en los laboratorios SENA de Ciencia, Investigación y Tecnología para la competencia Procesar la información de acuerdo con las necesidades de la organización.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
